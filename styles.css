@@ -9,7 +9,7 @@ body { overflow-x: hidden; }
 .nav-link:hover { color:#0878d8; }
 .service-card { border:1px solid #e2edf8;border-radius:1.5rem;padding:2rem;background:white;box-shadow:0 8px 30px rgba(8,47,112,.045);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease; }
 .service-card:hover { transform:translateY(-7px);box-shadow:0 18px 45px rgba(8,47,112,.12);border-color:#b8dcfa; }
-.service-icon { width:58px;height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:#eaf5ff;color:#0878d8;font-size:1.55rem;font-weight:800;margin-bottom:1.5rem; }
+.service-icon { width:58px;height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:#eaf5ff;color:#0878d8;font-size:1.55rem;font-weight:800;margin-bottom:1.25rem; }
 .service-card h3 { font-size:1.12rem;line-height:1.5;font-weight:800;color:#082f70; }
 .service-card p { margin-top:.65rem;color:#64748b;font-size:.92rem;line-height:1.8;min-height:5rem; }
 .service-card a { display:inline-block;margin-top:1.25rem;color:#0878d8;font-size:.86rem;font-weight:800; }
@@ -25,9 +25,11 @@ body { overflow-x: hidden; }
 .contact-item small { color:#a9c7ed;font-size:.75rem;margin-bottom:.2rem; }
 .contact-item strong { font-size:.95rem; }
 .form-label { display:block;font-size:.82rem;font-weight:700;color:#334155; }
-.form-label input,.form-label select,.form-label textarea { display:block;width:100%;margin-top:.55rem;border:1px solid #dbe5ef;border-radius:.75rem;padding:.85rem .95rem;font:inherit;font-size:.88rem;outline:none;background:#fff;transition:border .2s,box-shadow .2s; }
+.form-label input,.form-label select,.form-label textarea { display:block;width:100%;margin-top:.55rem;border:1px solid #dbe5ef;border-radius:.75rem;padding:.85rem .95rem;font:inherit;font-size:.82rem;outline:none; }
 .form-label input:focus,.form-label select:focus,.form-label textarea:focus { border-color:#0878d8;box-shadow:0 0 0 3px rgba(8,120,216,.12); }
+/* Show the entire core-services image without cropping its edges. */
+#home img[src="wish-it-services-reference.webp"] { display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain; }
 @media(max-width:767px) {
-  .nav-links.mobile-open { display:flex;position:absolute;top:80px;left:0;right:0;background:white;padding:1.25rem 1.5rem 1.5rem;flex-direction:column;align-items:stretch;gap:1rem;border-bottom:1px solid #dbeafe;box-shadow:0 18px 25px rgba(8,47,112,.1); }
+  .nav-links.mobile-open { display:flex;position:absolute;top:80px;left:0;right:0;background:white;padding:1.25rem 1.5rem 1.5rem;flex-direction:column;align-items:stretch;gap:1rem;border-bottom:1px solid #dbeafe;box-shadow:0 18px 30px rgba(8,47,112,.1); }
   .nav-links.mobile-open>a:last-child { text-align:center; }
 }
