@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WISH Information Technologies provides IT support, SAP and ERP consulting, ERP recovery and go-live support, Power BI dashboards, web development and POS systems in Sri Lanka." />
+  <meta name="theme-color" content="#082f70" />
+  <title>WISH Information Technologies | IT Solutions Under One Roof</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { wish: { navy: '#082f70', blue: '#0878d8', cyan: '#20b8d3', pale: '#eff7ff' } },
+        boxShadow: { soft: '0 18px 55px rgba(8,47,112,.12)' }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-['Inter'] text-slate-800 antialiased">
+  <header class="site-header sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-blue-100">
+    <nav class="mx-auto max-w-7xl px-5 lg:px-8 h-20 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3" aria-label="WISH IT home">
+        <img src="assets/wish-it-logo.jpg" alt="WISH IT logo" class="h-14 w-14 object-contain rounded-full" />
+        <span class="leading-tight"><strong class="block text-xl font-extrabold tracking-tight text-wish-navy">WISH IT</strong><small class="text-xs text-slate-500">Information Technologies</small></span>
+      </a>
+      <button id="menuButton" class="md:hidden rounded-xl border border-blue-100 p-2 text-wish-navy" aria-label="Open navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="navLinks" class="nav-links hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a class="nav-link" href="#home">Home</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#about">About Us</a><a class="nav-link" href="#contact">Contact</a>
+        <a href="#contact" class="rounded-full bg-wish-blue px-5 py-3 text-white shadow-lg shadow-blue-200 hover:bg-wish-navy transition">Get a Quote <span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero relative overflow-hidden">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28 grid lg:grid-cols-[1.08fr_.92fr] gap-14 items-center">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[.16em] text-wish-blue mb-7"><span class="h-2 w-2 rounded-full bg-cyan-400"></span> Your technology partner</div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-wish-navy">Smart technology.<br><span class="gradient-text">Stronger businesses.</span></h1>
+          <p class="mt-7 text-lg leading-8 text-slate-600 max-w-xl">Comprehensive IT solutions under one roof. From dependable IT support and SAP consulting to business intelligence and digital solutions, WISH IT helps your business move forward.</p>
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a href="#services" class="inline-flex justify-center items-center gap-2 rounded-full bg-wish-blue px-7 py-4 font-bold text-white shadow-xl shadow-blue-200 hover:-translate-y-1 hover:bg-wish-navy transition">Explore Our Services <span>→</span></a>
+            <a href="https://wa.me/94716626225" target="_blank" rel="noopener" class="inline-flex justify-center items-center gap-2 rounded-full border border-blue-200 bg-white px-7 py-4 font-bold text-wish-navy hover:border-wish-blue hover:bg-blue-50 transition"><span>◉</span> Chat on WhatsApp</a>
+          </div>
+          <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold text-slate-500"><span>✓ Practical solutions</span><span>✓ Business-focused support</span><span>✓ One technology partner</span></div>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-cyan-200/60 via-blue-100 to-blue-300/40 blur-2xl"></div>
+          <div class="relative rounded-[2rem] border border-white/80 bg-white/80 p-4 shadow-soft backdrop-blur">
+            <img src="assets/wish-it-services-reference.webp" alt="WISH IT core services: IT support, SAP and ERP consulting, Power BI, web development and POS systems" class="w-full rounded-2xl object-cover" />
+            <div class="absolute -bottom-5 -left-5 hidden sm:block rounded-2xl bg-wish-navy px-5 py-4 text-white shadow-xl"><p class="text-xs text-blue-200">WISH IT</p><p class="font-bold">IT solutions under one roof</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-sm font-extrabold uppercase tracking-[.2em] text-wish-blue">What we do</p>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-wish-navy">Our Core Services</h2>
+          <p class="mt-4 leading-7 text-slate-600">Reliable technology services designed to simplify operations, improve visibility and support your business growth.</p>
+        </div>
+        <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="service-card"><div class="service-icon">⌘</div><h3>IT Support &amp; Software Services</h3><p>Keep your business running smoothly with practical IT support, troubleshooting and software solutions.</p><a href="#contact">Discuss your IT needs <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">SAP</div><h3>SAP &amp; ERP Consulting</h3><p>Get more value from your ERP systems through support, process improvements, reporting and guidance.</p><a href="#contact">Talk to an ERP specialist <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">↻</div><h3>ERP Project Recovery &amp; Go-Live Support</h3><p>Get your ERP project back on track with focused recovery assistance and go-live support.</p><a href="#contact">Get project support <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon"><span class="bars"><i></i><i></i><i></i></span></div><h3>Power BI Dashboard Development</h3><p>Turn business data into actionable insights with clear, decision-ready dashboards and reports.</p><a href="#contact">Build your dashboard <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">&lt;/&gt;</div><h3>Web Development</h3><p>Build a stronger online presence with responsive websites tailored to your business needs.</p><a href="#contact">Create your website <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">▦</div><h3>POS Systems</h3><p>Smart point-of-sale solutions to help manage sales and support day-to-day business operations.</p><a href="#contact">Explore POS solutions <span>→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24 bg-wish-pale">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div>
+          <p class="text-sm font-extrabold uppercase tracking-[.2em] text-wish-blue">About WISH IT</p>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold leading-tight text-wish-navy">Technology that works for your business.</h2>
+          <p class="mt-6 text-slate-600 leading-8">WISH Information Technologies brings essential business technology services together in one place. We focus on practical, dependable solutions that help organisations manage their IT, make better use of business systems and embrace digital opportunities.</p>
+          <p class="mt-4 text-slate-600 leading-8">Whether you need ongoing IT assistance, ERP expertise, meaningful reports or a new digital platform, let's find the right solution for your business.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="rounded-3xl bg-white p-7 shadow-soft"><div class="text-3xl text-wish-blue">01</div><h3 class="mt-4 font-extrabold text-wish-navy">Understand</h3><p class="mt-2 text-sm leading-6 text-slate-500">We learn about your business and technology requirements.</p></div>
+          <div class="rounded-3xl bg-wish-navy p-7 text-white shadow-soft translate-y-8"><div class="text-3xl text-cyan-300">02</div><h3 class="mt-4 font-extrabold">Plan</h3><p class="mt-2 text-sm leading-6 text-blue-100">We identify a practical solution for your needs.</p></div>
+          <div class="rounded-3xl bg-wish-navy p-7 text-white shadow-soft"><div class="text-3xl text-cyan-300">03</div><h3 class="mt-4 font-extrabold">Deliver</h3><p class="mt-2 text-sm leading-6 text-blue-100">We help implement the solution and get you moving.</p></div>
+          <div class="rounded-3xl bg-white p-7 shadow-soft translate-y-8"><div class="text-3xl text-wish-blue">04</div><h3 class="mt-4 font-extrabold text-wish-navy">Support</h3><p class="mt-2 text-sm leading-6 text-slate-500">We remain focused on reliable business outcomes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white">
+      <div class="mx-auto max-w-5xl px-5 text-center">
+        <p class="text-sm font-extrabold uppercase tracking-[.2em] text-wish-blue">Let's work together</p>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-wish-navy">Have a technology challenge?</h2>
+        <p class="mt-4 text-slate-600 leading-7">Tell us what your business needs. We'll be happy to discuss a suitable solution.</p>
+        <a href="#contact" class="mt-8 inline-flex rounded-full bg-wish-blue px-8 py-4 font-bold text-white shadow-lg shadow-blue-200 hover:bg-wish-navy transition">Talk to WISH IT <span class="ml-2">→</span></a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section py-24 text-white">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-[.9fr_1.1fr] gap-14">
+        <div>
+          <p class="text-sm font-extrabold uppercase tracking-[.2em] text-cyan-300">Contact us</p>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Let's make IT work for you.</h2>
+          <p class="mt-5 leading-7 text-blue-100">Get in touch with WISH Information Technologies to discuss your IT, ERP, reporting or digital requirements.</p>
+          <div class="mt-9 space-y-5">
+            <a class="contact-item" href="mailto:wishit.lk@outlook.com"><span>✉</span><span><small>Email us</small><strong>wishit.lk@outlook.com</strong></span></a>
+            <a class="contact-item" href="tel:+94716626225"><span>☎</span><span><small>Call us</small><strong>071 662 6225</strong></span></a>
+            <a class="contact-item" href="https://wa.me/94716626225" target="_blank" rel="noopener"><span>◉</span><span><small>WhatsApp</small><strong>Chat with our team</strong></span></a>
+          </div>
+        </div>
+        <form id="contactForm" class="rounded-3xl bg-white p-7 sm:p-9 text-slate-800 shadow-2xl">
+          <h3 class="text-2xl font-extrabold text-wish-navy">Send us an enquiry</h3>
+          <p class="mt-2 text-sm text-slate-500">Complete the details and your email app will open with your enquiry.</p>
+          <div class="mt-7 grid sm:grid-cols-2 gap-5">
+            <label class="form-label">Your name<input required name="name" autocomplete="name" placeholder="Enter your name" /></label>
+            <label class="form-label">Email address<input required type="email" name="email" autocomplete="email" placeholder="you@example.com" /></label>
+            <label class="form-label sm:col-span-2">Service you are interested in<select name="service"><option>IT Support & Software Services</option><option>SAP & ERP Consulting</option><option>ERP Project Recovery & Go-Live Support</option><option>Power BI Dashboard Development</option><option>Web Development</option><option>POS Systems</option><option>Other enquiry</option></select></label>
+            <label class="form-label sm:col-span-2">How can we help?<textarea required name="message" rows="4" placeholder="Tell us briefly about your requirement..."></textarea></label>
+          </div>
+          <button class="mt-6 w-full rounded-xl bg-wish-blue px-6 py-4 font-bold text-white hover:bg-wish-navy transition" type="submit">Prepare Enquiry Email <span class="ml-1">→</span></button>
+          <p id="formNote" class="mt-3 text-xs text-slate-400">This form opens your default email application. No information is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#061f4c] py-7 text-blue-100">
+    <div class="mx-auto max-w-7xl px-5 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3"><img src="assets/wish-it-logo.jpg" alt="" class="h-10 w-10 rounded-full bg-white object-contain"><span class="font-bold tracking-wide">WISH Information Technologies</span></div>
+      <p class="text-xs text-blue-200">© <span id="year"></span> WISH IT. All rights reserved.</p>
+      <a href="#home" class="text-sm font-semibold hover:text-white">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
