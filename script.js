@@ -21,10 +21,17 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
+
   const form = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(`WISH IT Website Enquiry - ${form.get('service')}`);
-  const body = encodeURIComponent(
-    `Name: ${form.get('name')}\nEmail: ${form.get('email')}\nService: ${form.get('service')}\n\nMessage:\n${form.get('message')}`
-  );
-  window.location.href = `mailto:wishit.lk@outlook.com?subject=${subject}&body=${body}`;
+  const subject = `WISH IT Website Enquiry - ${form.get('service')}`;
+  const body = `Name: ${form.get('name')}\nEmail: ${form.get('email')}\nService: ${form.get('service')}\n\nMessage:\n${form.get('message')}`;
+  const outlookComposeUrl = new URL('https://outlook.live.com/mail/0/deeplink/compose');
+
+  outlookComposeUrl.searchParams.set('to', 'wishit.lk@outlook.com');
+  outlookComposeUrl.searchParams.set('subject', subject);
+  outlookComposeUrl.searchParams.set('body', body);
+
+  document.getElementById('formNote').textContent =
+    'Outlook is opening with your enquiry. Please review it and press Send to deliver your email.';
+  window.location.assign(outlookComposeUrl.toString());
 });
